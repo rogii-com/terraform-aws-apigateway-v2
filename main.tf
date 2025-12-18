@@ -162,8 +162,7 @@ locals {
 }
 
 module "acm" {
-  source  = "terraform-aws-modules/acm/aws"
-  version = "5.0.1"
+  source  = "git::https://github.com/rogii-com/terraform-aws-acm?ref=rogii-v5.0.1"
 
   create_certificate = local.create_domain_name && var.create_domain_records && local.create_certificate
 
